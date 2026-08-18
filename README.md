@@ -18,10 +18,12 @@ An automated Python script for batch image background removal using the **BiRefN
 
 ```bash
 pip install torch torchvision pillow transformers
+```
 
 How to Run
 Place your input images in the same directory as run_birefnet.py.
 Run the script from your terminal or command prompt:
+```bash
 python run_birefnet.py
-
+```
 The transparent background outputs will be saved in the same directory with an output_ prefix (e.g., output_bird.png).
